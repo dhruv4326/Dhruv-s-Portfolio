@@ -19,7 +19,7 @@ const Footer = () => {
                 </Link>
             </span>
 
-            <p className='text-slate-600'> &copy; 2025 Dhruv.</p>
+            <p className='text-slate-600'> &copy; 2026 Dhruv.</p>
         </div>
    </footer>
   )
